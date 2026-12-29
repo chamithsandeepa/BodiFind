@@ -1,0 +1,44 @@
+{
+  "name": "@bodifind/web",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start -p 3000",
+    "lint": "tsc --noEmit",
+    "typecheck": "tsc --noEmit",
+    "test": "node -e \"console.log('Run test:ui for Vitest or test:e2e for Playwright')\"",
+    "test:ui": "vitest run",
+    "test:e2e": "playwright test",
+    "clean": "node -e \"require('fs').rmSync('.next', { recursive: true, force: true })\""
+  },
+  "dependencies": {
+    "@bodifind/contracts": "workspace:*",
+    "@bodifind/ui": "workspace:*",
+    "@hookform/resolvers": "^4.1.3",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.487.0",
+    "next": "^15.2.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-hook-form": "^7.54.2",
+    "tailwind-merge": "^3.1.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@bodifind/config": "workspace:*",
+    "@playwright/test": "^1.51.1",
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.2.0",
+    "@types/node": "^22.13.10",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "autoprefixer": "^10.4.21",
+    "jsdom": "^26.0.0",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.8.2",
+    "vitest": "^3.0.9"
+  }
+}

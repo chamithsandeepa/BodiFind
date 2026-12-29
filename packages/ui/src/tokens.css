@@ -1,0 +1,45 @@
+:root {
+  /* Brand Colors — BodiFind Emerald */
+  --bf-emerald-50: #ecfdf5;
+  --bf-emerald-100: #d1fae5;
+  --bf-emerald-200: #a7f3d0;
+  --bf-emerald-300: #6ee7b7;
+  --bf-emerald-400: #34d399;
+  --bf-emerald-500: #10b981;
+  --bf-emerald-600: #059669;
+  --bf-emerald-700: #047857;
+  --bf-emerald-800: #065f46;
+  --bf-emerald-900: #064e3b;
+
+  /* Neutrals */
+  --bf-bg: #ffffff;
+  --bf-bg-subtle: #f8faf9;
+  --bf-bg-muted: #f1f5f3;
+  --bf-border: #e2e8e5;
+  --bf-border-strong: #cbd5d0;
+  --bf-fg: #0f172a;
+  --bf-fg-secondary: #334155;
+  --bf-fg-muted: #64748b;
+
+  /* Semantic Status */
+  --bf-success: #059669;
+  --bf-success-bg: #ecfdf5;
+  --bf-warning: #d97706;
+  --bf-warning-bg: #fffbeb;
+  --bf-danger: #dc2626;
+  --bf-danger-bg: #fef2f2;
+  --bf-info: #0284c7;
+  --bf-info-bg: #f0f9ff;
+
+  /* Radii & Elevation */
+  --bf-radius-sm: 0.5rem;
+  --bf-radius-md: 0.75rem;
+  --bf-radius-lg: 1rem;
+  --bf-radius-xl: 1.25rem;
+  --bf-shadow-xs: 0 1px 2px 0 rgba(15, 23, 42, 0.04);
+  --bf-shadow-sm: 0 1px 3px 0 rgba(15, 23, 42, 0.06), 0 1px 2px -1px rgba(15, 23, 42, 0.04);
+  --bf-shadow-md: 0 6px 16px -4px rgba(15, 23, 42, 0.08), 0 2px 4px -2px rgba(15, 23, 42, 0.04);
+
+  /* Typography */
+  --font-sans: var(--font-inter), var(--font-noto-sinhala), var(--font-noto-tamil), system-ui, -apple-system, sans-serif;
+}
